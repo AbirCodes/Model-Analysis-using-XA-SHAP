@@ -21,5 +21,6 @@ This repository contains **SHAP explainability plots** and code for analyzing th
 ## 🚀 Usage
 1. Clone this repo:
    ```bash
-   git clone https://github.com/AbirCodes/Model-Analysis-using-XAI.git
-   cd ozone-shap-analysis
+   git clone https://github.com/AbirCodes/Model-Analysis-using-XA-SHAP.git
+
+
